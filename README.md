@@ -1,21 +1,46 @@
-# CaliperDev — Local-First AI Security, Quant Research & Deterministic Dev Tools
+# CaliperDev — Local-First AI DevTools, Quant Research & Privacy Utilities
 
-> **Zero cloud lock-in · Sub-millisecond pure-stdlib engines · Verified benchmarks · Live browser sandboxes**  
-> **Official Studio & 62-Page Interactive Hub:** https://caliperdev.site
+Pure-stdlib Python & browser-local tools that run offline with zero telemetry, zero external runtime dependencies, and reproducible benchmarks.
 
-## Live Open-Source Flagships (MIT License)
+- **Official Hub (`164` static pages & browser sandboxes):** https://caliperdev.site
+- **Pure-DevTools Catalog (`$99` 10-in-1 Suite):** https://caliperdev.site/devtools.html
+- **Live Storefront (itch.io):** https://lllooo165.itch.io
+- **CN Offline Privacy Tools (`24-in-1` Browser Hub):** https://caliperdev.site/cn-tools/index.html
 
-| Project | What It Solves | Verified Benchmark | Live Browser Sandbox | Pro Edition |
-|---|---|---|---|---|
-| **[AgentShield MCP](https://github.com/233333hi/agentshield-mcp)** | Pre-execution firewall blocking OWASP LLM01–LLM10 prompt injection, MCP tool poisoning & Unicode smuggling | `100%` F1 / `0%` FPR on 132 scenarios · `0.127 ms` p50 | [Try Live](https://caliperdev.site/playgrounds/agentshield_live_sandbox.html) | [$19 on itch.io](https://lllooo165.itch.io/agentshield-pro) |
-| **[EvalBench OSS](https://github.com/233333hi/evalbench-oss)** | Zero-API-cost deterministic LLM CI regression gate (JUnit XML + PR diff) | `385,000+` assertions/sec · `$0.00` LLM-judge spend | [Try Live](https://caliperdev.site/playgrounds/evalbench_live_sandbox.html) | [$29 Pro Suite](https://caliperdev.site/pricing.html) |
-| **[QuantMCP OSS](https://github.com/233333hi/quantmcp-oss)** | Local offline JSON-RPC 2.0 stdio MCP server for quantitative finance (Claude/Cursor/IDE) | `0.0056 ms` warm p50 · `<1e-10` Black-Scholes parity | [Try Live](https://caliperdev.site/playgrounds/quantmcp_live_sandbox.html) | [$39 Pro Suite](https://caliperdev.site/pricing.html) |
-| **[AlphaPulse Quant](https://github.com/233333hi/alphapulse-quant)** | Zero-lookahead causal backtesting & multi-exchange funding/cointegration research | Bit-exact `0.00e+00` causal prefix-invariance canary | [Try Live](https://caliperdev.site/playgrounds/alphapulse_live_sandbox.html) | [$29 on itch.io](https://lllooo165.itch.io/alphapulse-pro) |
-| **[TokenForge FinOps](https://github.com/233333hi/tokenforge-finops)** | Real-time LLM token telemetry & loopback HTTP 429 hard USD budget circuit breaker | `1.1M+` events/sec pure stdlib | [Try Live](https://caliperdev.site/playgrounds/tokenforge_live_sandbox.html) | [$29 on itch.io](https://lllooo165.itch.io/tokenforge-pro) |
-| **[AgentOps Guard](https://github.com/233333hi/agentops-guard)** | Unified Layer-0 AI Agent Security (`403`) + Budget (`429`) local firewall proxy | `0.136 ms` combined inspection p50 | [Try Live](https://caliperdev.site/playgrounds/agentops_firewall_sandbox.html) | [$129 on itch.io](https://lllooo165.itch.io/agentops-guard) |
-| **[LocalVault AI NAS](https://github.com/233333hi/localvault-ai-nas)** | 5-in-1 zero-cloud-leak Docker privacy appliance (GB/T 7713 thesis, 100k CSV, ATS resume, contract audit, source packager) | `<150 MB` RAM · `0` bytes cloud egress | [Free Browser Tools](https://caliperdev.site/cn-tools/index.html) | [Documentation](https://caliperdev.site/guides/local-privacy-ai-nas-docker-guide.html) |
+## Pure-DevTools & Agent Reliability (MIT)
 
-## Free Browser-Local Utilities & Guides
-- **40 Technical Guides (OWASP LLM01–10, MCP, Cointegration, Risk Parity, LLM Cost Math):** https://caliperdev.site/guides/
-- **5 Zero-Upload Privacy Web Tools (CN/EN):** https://caliperdev.site/cn-tools/index.html
-- **Live Paid Pro Downloads (`itch.io`):** https://lllooo165.itch.io/
+| Repository | Problem Solved | Measured Throughput / Latency | Interactive Sandbox |
+|---|---|---|---|
+| **[agentshield-mcp](https://github.com/233333hi/agentshield-mcp)** | Pre-execution firewall for OWASP LLM01–LLM10 prompt injection, MCP tool poisoning, and Unicode smuggling | `100%` F1 / `0%` FPR (`132` scenarios) · `0.127 ms` p50 | [Sandbox](https://caliperdev.site/playgrounds/agentshield_live_sandbox.html) |
+| **[evalbench-oss](https://github.com/233333hi/evalbench-oss)** | Deterministic LLM CI regression gate with JUnit XML and PR diff output (`$0` LLM-judge spend) | `385,000+` assertions/sec | [Sandbox](https://caliperdev.site/playgrounds/evalbench_live_sandbox.html) |
+| **[tokenforge-finops](https://github.com/233333hi/tokenforge-finops)** | Multi-provider LLM token cost analyzer, cache-hit estimator, and CI budget gate | `100k+` log records/sec | [Sandbox](https://caliperdev.site/playgrounds/tokenforge_live_sandbox.html) |
+| **[agentops-guard](https://github.com/233333hi/agentops-guard)** | Local JSONL trace auditor for retry loops, tool errors, and runaway token spend | Sub-ms per trace | [Sandbox](https://caliperdev.site/playgrounds/agentops_live_sandbox.html) |
+| **[promptdiff-oss](https://github.com/233333hi/promptdiff-oss)** | Deterministic system-prompt regression diff and token-delta linter for CI | Sub-ms per diff | [Sandbox](https://caliperdev.site/playgrounds/promptdiff_live_sandbox.html) |
+| **[mcpbench-oss](https://github.com/233333hi/mcpbench-oss)** | Stdio JSON-RPC 2.0 MCP server latency profiler, schema validator, and drift detector | Sub-ms harness overhead | [Sandbox](https://caliperdev.site/playgrounds/mcpbench_live_sandbox.html) |
+| **[ragaudit-oss](https://github.com/233333hi/ragaudit-oss)** | Offline RAG retrieval, citation grounding, and chunk-coverage auditor | `0` API calls required | [Sandbox](https://caliperdev.site/playgrounds/ragaudit_live_sandbox.html) |
+| **[logshrink-oss](https://github.com/233333hi/logshrink-oss)** | Structured JSONL / NDJSON & OpenTelemetry trace compressor and PII redactor for LLM context windows | `60–85%` token reduction | [Sandbox](https://caliperdev.site/playgrounds/logshrink_live_sandbox.html) |
+| **[schemaguard-oss](https://github.com/233333hi/schemaguard-oss)** | Deterministic JSON Schema & MCP tool-call output validator and auto-repair gate for CI | `350k+` checks/sec | [Sandbox](https://caliperdev.site/playgrounds/schemaguard_live_sandbox.html) |
+| **[contexttrim-oss](https://github.com/233333hi/contexttrim-oss)** | Python AST skeletonizer and knapsack context-window packer with strict token budgets | `1.65M+` LOC/sec compact mode | [Sandbox](https://caliperdev.site/playgrounds/contexttrim_live_sandbox.html) |
+| **[tracediff-oss](https://github.com/233333hi/tracediff-oss)** | Offline multi-agent JSONL/OTel trajectory diff engine (LCS tool edit distance, loop & allowlist CI gate) | `2.64M+` spans/sec | [Sandbox](https://caliperdev.site/devtools.html) |
+
+## Quantitative Research & Read-Only Market Microstructure (MIT)
+
+*All market tools are strictly read-only analytical research engines (`auto_trade_enabled: false`, `$0` execution) and are not financial advice.*
+
+| Repository | Scope | Key Highlights |
+|---|---|---|
+| **[quantmcp-oss](https://github.com/233333hi/quantmcp-oss)** | Local stdio JSON-RPC 2.0 MCP server (`v1.2.0`) for quantitative finance in Claude / Cursor / IDE | `0.0056 ms` warm p50 · `<1e-10` Black-Scholes & Greeks parity |
+| **[polyarb-oss](https://github.com/233333hi/polyarb-oss)** | Read-only binary prediction-market orderbook vig, arbitrage gap, and Quarter-Kelly math verifier | Exact integer-basis-point math · `0` trading keys |
+| **[arb-radar-oss](https://github.com/233333hi/arb-radar-oss)** | Read-only cross-venue prediction-market vig & maker/taker fee-frontier telemetry MCP | `0.30 ms` warm stdio MCP · `read_only: true` |
+
+## Local-First Privacy & Edge NAS (MIT)
+
+| Repository | Scope | Key Highlights |
+|---|---|---|
+| **[localvault-ai-nas](https://github.com/233333hi/localvault-ai-nas)** | Air-gapped local NAS PII redaction & document search studio (`v2.5.0`, Docker Compose ready) | `<150 MB` RAM · `46 ms` local redaction · `0` cloud uploads |
+
+## Engineering Principles
+
+1. **Zero Hidden Dependencies:** Core Python engines rely strictly on the Python standard library; browser sandboxes use zero external CDNs and zero background network calls.
+2. **Offline Verification:** Every release ships with deterministic `self-test` commands, SHA-256 artifact checksums on [caliperdev.site/activate.html](https://caliperdev.site/activate.html), and reproducible pytest suites.
+3. **Strict Safety Boundaries:** Analytical market modules are read-only by construction (`auto_trade_enabled: false`), and privacy tools process all data locally in memory.
