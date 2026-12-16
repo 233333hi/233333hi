@@ -6,6 +6,7 @@ Pure-stdlib Python & browser-local tools that run offline with zero telemetry, z
 - **Pure-DevTools Catalog (`12-in-1` Suite):** https://caliperdev.site/devtools.html
 - **Live Storefront (itch.io):** https://lllooo165.itch.io
 - **CN Offline Privacy Tools (`30-in-1` Browser Hub):** https://caliperdev.site/cn-tools/index.html
+- **Creator Support / Afdian (爱发电官方主页):** https://afdian.com/a/caliperdev
 
 ## Pure-DevTools & Agent Reliability (MIT)
 
