@@ -2,16 +2,16 @@
 
 Pure-stdlib Python & browser-local tools that run offline with zero telemetry, zero external runtime dependencies, and reproducible benchmarks.
 
-- **Official Hub (`164` static pages & browser sandboxes):** https://caliperdev.site
-- **Pure-DevTools Catalog (`$99` 10-in-1 Suite):** https://caliperdev.site/devtools.html
+- **Official Hub (`180` static pages & browser sandboxes):** https://caliperdev.site
+- **Pure-DevTools Catalog (`12-in-1` Suite):** https://caliperdev.site/devtools.html
 - **Live Storefront (itch.io):** https://lllooo165.itch.io
-- **CN Offline Privacy Tools (`24-in-1` Browser Hub):** https://caliperdev.site/cn-tools/index.html
+- **CN Offline Privacy Tools (`30-in-1` Browser Hub):** https://caliperdev.site/cn-tools/index.html
 
 ## Pure-DevTools & Agent Reliability (MIT)
 
 | Repository | Problem Solved | Measured Throughput / Latency | Interactive Sandbox |
 |---|---|---|---|
-| **[agentshield-mcp](https://github.com/233333hi/agentshield-mcp)** | Pre-execution firewall for OWASP LLM01–LLM10 prompt injection, MCP tool poisoning, and Unicode smuggling | `100%` F1 / `0%` FPR (`132` scenarios) · `0.127 ms` p50 | [Sandbox](https://caliperdev.site/playgrounds/agentshield_live_sandbox.html) |
+| **[agentshield-mcp](https://github.com/233333hi/agentshield-mcp)** *(TensorBlock MCP Index)* | Pre-execution firewall for OWASP LLM01–LLM10 prompt injection, MCP tool poisoning, and Unicode smuggling | `100%` F1 / `0%` FPR (`132` scenarios) · `0.127 ms` p50 | [Sandbox](https://caliperdev.site/playgrounds/agentshield_live_sandbox.html) |
 | **[evalbench-oss](https://github.com/233333hi/evalbench-oss)** | Deterministic LLM CI regression gate with JUnit XML and PR diff output (`$0` LLM-judge spend) | `385,000+` assertions/sec | [Sandbox](https://caliperdev.site/playgrounds/evalbench_live_sandbox.html) |
 | **[tokenforge-finops](https://github.com/233333hi/tokenforge-finops)** | Multi-provider LLM token cost analyzer, cache-hit estimator, and CI budget gate | `100k+` log records/sec | [Sandbox](https://caliperdev.site/playgrounds/tokenforge_live_sandbox.html) |
 | **[agentops-guard](https://github.com/233333hi/agentops-guard)** | Local JSONL trace auditor for retry loops, tool errors, and runaway token spend | Sub-ms per trace | [Sandbox](https://caliperdev.site/playgrounds/agentops_live_sandbox.html) |
@@ -21,7 +21,9 @@ Pure-stdlib Python & browser-local tools that run offline with zero telemetry, z
 | **[logshrink-oss](https://github.com/233333hi/logshrink-oss)** | Structured JSONL / NDJSON & OpenTelemetry trace compressor and PII redactor for LLM context windows | `60–85%` token reduction | [Sandbox](https://caliperdev.site/playgrounds/logshrink_live_sandbox.html) |
 | **[schemaguard-oss](https://github.com/233333hi/schemaguard-oss)** | Deterministic JSON Schema & MCP tool-call output validator and auto-repair gate for CI | `350k+` checks/sec | [Sandbox](https://caliperdev.site/playgrounds/schemaguard_live_sandbox.html) |
 | **[contexttrim-oss](https://github.com/233333hi/contexttrim-oss)** | Python AST skeletonizer and knapsack context-window packer with strict token budgets | `1.65M+` LOC/sec compact mode | [Sandbox](https://caliperdev.site/playgrounds/contexttrim_live_sandbox.html) |
-| **[tracediff-oss](https://github.com/233333hi/tracediff-oss)** | Offline multi-agent JSONL/OTel trajectory diff engine (LCS tool edit distance, loop & allowlist CI gate) | `2.64M+` spans/sec | [Sandbox](https://caliperdev.site/devtools.html) |
+| **[tracediff-oss](https://github.com/233333hi/tracediff-oss)** | Offline multi-agent JSONL/OTel trajectory diff engine (LCS tool edit distance, loop & allowlist CI gate) | `2.64M+` spans/sec | [Sandbox](https://caliperdev.site/playgrounds/tracediff_live_sandbox.html) |
+| **[cachesim-oss](https://github.com/233333hi/cachesim-oss)** | 3-cloud LLM prompt-cache & prefix-trie replay simulator (Anthropic / OpenAI / Gemini) | `188k+` turns/sec | [Sandbox](https://caliperdev.site/playgrounds/cachesim_live_sandbox.html) |
+| **[quotagate-oss](https://github.com/233333hi/quotagate-oss)** | Multi-tenant LLM rate-limit (RPM/TPM token-bucket), burst-429 & daily spend-cap replay simulator | `669k+` reqs/sec | [Sandbox](https://caliperdev.site/playgrounds/quotagate_live_sandbox.html) |
 
 ## Quantitative Research & Read-Only Market Microstructure (MIT)
 
@@ -29,9 +31,9 @@ Pure-stdlib Python & browser-local tools that run offline with zero telemetry, z
 
 | Repository | Scope | Key Highlights |
 |---|---|---|
-| **[quantmcp-oss](https://github.com/233333hi/quantmcp-oss)** | Local stdio JSON-RPC 2.0 MCP server (`v1.2.0`) for quantitative finance in Claude / Cursor / IDE | `0.0056 ms` warm p50 · `<1e-10` Black-Scholes & Greeks parity |
+| **[quantmcp-oss](https://github.com/233333hi/quantmcp-oss)** *(TensorBlock MCP Index)* | Local stdio JSON-RPC 2.0 MCP server (`v1.2.0`) for quantitative finance in Claude / Cursor / IDE | `0.0056 ms` warm p50 · `<1e-10` Black-Scholes & Greeks parity |
 | **[polyarb-oss](https://github.com/233333hi/polyarb-oss)** | Read-only binary prediction-market orderbook vig, arbitrage gap, and Quarter-Kelly math verifier | Exact integer-basis-point math · `0` trading keys |
-| **[arb-radar-oss](https://github.com/233333hi/arb-radar-oss)** | Read-only cross-venue prediction-market vig & maker/taker fee-frontier telemetry MCP | `0.30 ms` warm stdio MCP · `read_only: true` |
+| **[arb-radar-oss](https://github.com/233333hi/arb-radar-oss)** | Read-only cross-venue prediction-market vig, exposure guard & maker/taker fee-frontier MCP (`v1.1.0`, `8` tools) | `0.20 ms` warm stdio MCP · `read_only: true` |
 
 ## Local-First Privacy & Edge NAS (MIT)
 
